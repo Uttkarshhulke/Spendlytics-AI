@@ -1,0 +1,4 @@
+pandas
+matplotlib
+PyPDF2
+streamlit
